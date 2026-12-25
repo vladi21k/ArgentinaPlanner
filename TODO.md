@@ -9,7 +9,7 @@ Prioritized action list. Full details, references, and status for every line ite
 ## Done
 
 - [x] International flights (Home ⇄ EZE)
-- [x] All 6 domestic flight legs (Flybondi flights replaced by AR1792, AR1775, AR1880, AR1899, AR1695, JetSMART JA3046)
+- [x] All 6 domestic flight legs (Flybondi flights replaced by AR1792, AR1775, JA3203, AR1899, AR1695, JetSMART JA3046)
 - [x] Bariloche hotel (Dec 23–Jan 1, incl. NYE)
 - [x] Bariloche car rental (Dec 23–Jan 2)
 - [x] El Calafate hotel (Dec 20–23, 3 nights — Hosteria Los Canelos, 2× Superior Queen)

@@ -19,13 +19,13 @@ Track all advance bookings here. Update the **Status** column as items are confi
 
 Book on [Aerolíneas Argentinas](https://www.aerolineas.com.ar), [Flybondi](https://www.flybondi.com), or [JetSMART](https://www.jetsmart.com). Tickets and receipts are in `docs/` (kept local, not in the repo).
 
-All four Flybondi flights (FO5102, FO5101, FO5540, FO5245) were cancelled and replaced; refunds are tracked via MyTrip (orders 1133-028-244, 1137-411-106, 1132-869-097, receipt 1134-074-608).
+All four Flybondi flights (FO5102, FO5101, FO5540, FO5245) were cancelled and replaced; refunds are tracked via MyTrip (orders 1133-028-244, 1137-411-106, 1132-869-097, receipt 1134-074-608). Aerolíneas AR1880 (Dec 13, Trip.com 1378836986575890) was also cancelled and replaced by JetSMART JA3203, booked on Kiwi.
 
 | # | Route | Date | Airports | Booked | Booking Ref | Status | Notes |
 |---|-------|------|----------|--------|-------------|--------|-------|
 | 1 | Buenos Aires → Puerto Iguazú | Dec 11 | AEP → IGR | **Aerolíneas AR1792 · 18:30–20:25** | Mytickets | ✅ | Replaces cancelled FO5102. Personal item only (no carry-on or checked bag). Hotel check-in closes 22:00 |
 | 2a | Puerto Iguazú → Buenos Aires | Dec 13 | IGR → AEP | **Aerolíneas AR1775 · 11:25–13:25** | Mytickets | ✅ | Replaces cancelled FO5101. Personal item only. Separate ticket from 2b |
-| 2b | Buenos Aires → Ushuaia | Dec 13 | EZE → USH | **Aerolíneas AR1880 · 16:25–20:05** | 1378836986575890 | ✅ | Separate booking; e-ticket shows four 15 kg checked bags. Tight connection from AR1775 (AEP → EZE transfer) |
+| 2b | Buenos Aires → Ushuaia | Dec 13 | AEP → USH | **JetSMART JA3203 · 17:30–21:12** | Kiwi 867 078 839 | ✅ | Replaces cancelled AR1880. Personal item and one 23 kg checked bag each. Separate ticket from 2a |
 | 3 | Ushuaia → El Chaltén (via FTE) | Dec 17 | USH → FTE | **Aerolíneas AR1899 · 15:20–16:40** (Premium Economy) | Expedia #73605232146626 | ✅ | Replaces cancelled FO5540. Seats 02A/02C/02D/02F; carry-on and 1st checked bag included. Re-time the FTE → El Chaltén transfer for the 16:40 arrival |
 | 4 | El Calafate → Bariloche | Dec 23 | FTE → BRC | **Aerolíneas AR1695 · 09:25–11:10** | PNR CJYSVG / YI5FMFDH | ✅ | Personal item only (3 kg) — **buy checked bags for all 4** |
 | 5 | Bariloche → Buenos Aires | Jan 2 | BRC → AEP | **JetSMART JA3046 · 08:36–10:44** | — | ✅ | Replaces cancelled FO5245 (change confirmed by JetSMART email). Check baggage allowance; return the rental car early that morning |
@@ -38,7 +38,7 @@ All four Flybondi flights (FO5102, FO5101, FO5540, FO5245) were cancelled and re
 |---|----------|-------|----------------|-------------|--------|-------|
 | 1 | Buenos Aires | Dec 9–11 (2 nights) | **Midtown Boutique Hotel** | — | ✅ | Booking.com confirmation shown; check-in from 15:00 Dec 9, check-out by 11:00 Dec 11; Diagonal Roque Sáenz Peña 1178, Buenos Aires |
 | 2 | Puerto Iguazú | Dec 11–13 (2 nights) | **Alojamiento mei-mei** | — | ✅ | Booking.com confirmation shown; check-in 14:00–22:00 Dec 11 (AR1792 lands 20:25 — confirm arrival before the 22:00 cutoff), check-out 07:00–10:00 Dec 13; 165 Balbino Brañas, Puerto Iguazú |
-| 3 | Ushuaia | Dec 13–16 | — | — | ✅ | **4 nights** (13, 14, 15, 16), **checkout Dec 17**. AR1880 landed 20:05 Dec 13 |
+| 3 | Ushuaia | Dec 13–16 | — | — | ✅ | **4 nights** (13, 14, 15, 16), **checkout Dec 17**. JA3203 landed 21:12 Dec 13 |
 | 4 | El Chaltén | Dec 17–19 | **Chaltén Apart 365** (Llao Llao N 65) | Booking.com #5878731853 | ✅ | 1 apartment, 4 adults; free cancellation until 9 Dec 23:59 El Chaltén time, then US$336 fee; check-in Dec 17 (AR1899 lands FTE 16:40), check-out Dec 20 08:00–10:00 |
 | 5 | El Calafate | Dec 20–22 | **Hosteria Los Canelos** | Booking.com #6399.346.449 | ✅ | 2× Superior Queen Room (4 adults); non-refundable; breakfast incl.; check-in 15:00, check-out 10:00 Dec 23 (well ahead of 09:25 flight). Single continuous stay — no split/return night |
 | 6 | **Bariloche** | **Dec 23–Jan 1** | — | — | ✅ | Booked (10 nights, incl. NYE) |
